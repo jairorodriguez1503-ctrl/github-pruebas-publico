@@ -2,8 +2,14 @@ CAPACITACIÓN GITHUB
 
 Proyecto: CHATGPT_CODEX_AUTOMATIZACION
 Actividad: GITHUB-05
-Ejercicio: E13
-Version: 1.0
+Ejercicio: E16
+Version: 2.0
 
 Este archivo se utiliza para aprender a crear,
 almacenar y actualizar archivos mediante GitHub.
+
+ACTUALIZACIÓN V2.0:
+- Creación de repositorios públicos y privados.
+- Subida de archivos desde la computadora.
+- Organización de archivos en carpetas.
+- Aprendizaje del control de versiones.
