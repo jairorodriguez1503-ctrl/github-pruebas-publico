@@ -1,0 +1,9 @@
+CAPACITACIÓN GITHUB
+
+Proyecto: CHATGPT_CODEX_AUTOMATIZACION
+Actividad: GITHUB-05
+Ejercicio: E13
+Version: 1.0
+
+Este archivo se utiliza para aprender a crear,
+almacenar y actualizar archivos mediante GitHub.
