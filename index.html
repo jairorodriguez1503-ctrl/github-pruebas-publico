@@ -1,0 +1,114 @@
+&lt;!DOCTYPE html&gt;
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Mi primera página web</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f1f5f9;
+            color: #263238;
+        }
+
+        header, footer {
+            background: #16324f;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        main {
+            max-width: 850px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        section {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+
+        a {
+            display: inline-block;
+            background: #16324f;
+            color: white;
+            padding: 12px 18px;
+            margin: 5px;
+            border-radius: 5px;
+            text-decoration: none;
+        }
+
+        a:hover {
+            background: #285780;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Mi primera página web</h1>
+        <p>Capacitación práctica — GitHub</p>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>01. Imagen de prueba</h2>
+
+            <img src="imagenes/imagen_prueba.jpg"
+                 alt="Imagen de capacitación GitHub">
+        </section>
+
+        <section>
+            <h2>02. Documento PDF</h2>
+            <p>Documento de capacitación.</p>
+
+            <a href="documentos/documento_prueba.pdf"
+               target="_blank" rel="noopener">
+                Ver PDF
+            </a>
+
+            <a href="documentos/documento_prueba.pdf"
+               download>
+                Descargar PDF
+            </a>
+        </section>
+
+        <section>
+            <h2>03. Código Arduino</h2>
+            <p>Programa de ejemplo para Arduino UNO.</p>
+
+            <a href="https://github.com/jairorodriguez1503-ctrl/github-pruebas-publico/blob/main/codigo/codigo_prueba.ino"
+               target="_blank" rel="noopener">
+                Ver código
+            </a>
+
+            <a href="codigo/codigo_prueba.ino"
+               download>
+                Descargar código
+            </a>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>CHATGPT_CODEX_AUTOMATIZACION</p>
+        <p>Capacitación GitHub — 2026</p>
+    </footer>
+
+</body>
+</html>
